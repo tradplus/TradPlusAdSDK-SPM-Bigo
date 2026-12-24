@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/bigo-ads/BigoADS-Swift-Package.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPBigoAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo/releases/download/15.20.0/TPBigoAdapter-15.20.0.xcframework.zip",
-            checksum: "95d01b564fff3db86526d7763c0b5dd7f54b7dfd2913553dc7fca5293892c75d"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Bigo/releases/download/15.21.0/TPBigoAdapter-15.21.0.xcframework.zip",
+            checksum: "eb424e70d6a8b93a6c8b9cdae3a4b8833f439accf2a892206d7e754a43f2140a"
         ),
     ]
 )
